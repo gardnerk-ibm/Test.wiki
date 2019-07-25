@@ -1,6 +1,6 @@
 **Overview**
-* [What is HUN Platform?](wiki/HUN-Overview#hun-what)
-* [Why HUN Platform?](wiki/HUN-Overview#hun-why)
+* [What is HUN Platform?](wiki/HUN-Overview#what-is-hun-platform?)
+* [Why HUN Platform?](wiki/HUN-Overview#why-hun-platform)
 * [HUN Architecture](wiki/HUN-Overview#hun-architecture)
 * [IBM HCLS SDK](test.com)
 

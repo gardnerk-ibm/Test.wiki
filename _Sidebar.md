@@ -9,7 +9,6 @@
 * [Setup SDK](test.com)
 * [Solution Template](test.com)
 * [Pattern Template](test.com)
-* <a href="http://cnn.com/" target="_blank">CNN</a>
 
 **Deployment**
 * [Deployment Processes](test.com)

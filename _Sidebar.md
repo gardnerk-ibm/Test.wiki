@@ -1,7 +1,7 @@
 **Overview**
 * [What is HUN Platform?](test.com)
 * [Why HUN Platform?](test.com)
-* [HUN Architecture](https://github.com/gardnerk-ibm/test/wiki/HUN-Overview/#-HUN-test)
+* [HUN Architecture](#-HUN-test)
 * [IBM HCLS SDK](test.com)
 
 **Build your first app**

@@ -5,10 +5,11 @@
 * [IBM HCLS SDK](test.com)
 
 **Build your first app**
-* [Access to HUN Management Portal to access SDK](http://cnn.com){:target="_blank"}
+* [Access to HUN Management Portal to access SDK](test.com)
 * [Setup SDK](test.com)
 * [Solution Template](test.com)
 * [Pattern Template](test.com)
+* <a href="http://cnn.com/" target="_blank">CNN</a>
 
 **Deployment**
 * [Deployment Processes](test.com)

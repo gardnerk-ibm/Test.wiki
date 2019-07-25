@@ -1,8 +1,9 @@
 **HUN Overview**
-* [What is HUN Platform?](https://github.com/gardnerk-ibm/test/wiki/HUN-Overview#what-is-hun-platform)
-* [Why HUN Platform?](https://github.com/gardnerk-ibm/test/wiki/HUN-Overview#why-hun-platform)
+* [What is HUN Platform?](https://github.com/gardnerk-ibm/test/blob/master/README.md#what-is-hun-platform)
+* [Why HUN Platform?](https://github.com/gardnerk-ibm/test/blob/master/README.md#why-hun-platform)
 * [HUN Architecture](https://github.com/gardnerk-ibm/test/wiki/HUN-Overview#hun-architecture)
 * [IBM HCLS SDK](test.com)
+
 
 **Build your first app**
 * [Access to HUN Management Portal to access SDK](test.com)
